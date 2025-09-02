@@ -1,0 +1,33 @@
+
+@page "/avalonia-host"
+@using BlazorApp.Components
+@using Microsoft.AspNetCore.Components.Forms
+@inject Shared.SchedulerVm Vm
+
+<StateSubscriber T="Shared.SchedulerVm" Source="Vm" />
+
+<div class="controls">
+    <label>Machine:
+        <select @bind="Vm.SelectedMachine">
+            @foreach (var m in Vm.Machines) { <option value="@m">@m</option> }
+        </select>
+    </label>
+
+    <label>Start:
+        <InputDate @bind-Value="Vm.Start" />
+        <input type="time" @bind="Vm.Start" />
+    </label>
+
+    <label>End:
+        <InputDate @bind-Value="Vm.End" />
+        <input type="time" @bind="Vm.End" />
+    </label>
+</div>
+
+<AvaloniaView />
+@code {
+    protected override void OnInitialized()
+    {
+        Shared.Bridge.Vm ??= Vm;
+    }
+}

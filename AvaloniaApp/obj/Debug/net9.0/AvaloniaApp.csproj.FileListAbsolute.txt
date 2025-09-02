@@ -1,0 +1,17 @@
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/bin/Debug/net9.0/AvaloniaApp.deps.json
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/bin/Debug/net9.0/AvaloniaApp.dll
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/bin/Debug/net9.0/AvaloniaApp.pdb
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/bin/Debug/net9.0/Shared.dll
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/bin/Debug/net9.0/Shared.pdb
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/obj/Debug/net9.0/AvaloniaApp.csproj.AssemblyReference.cache
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/obj/Debug/net9.0/Avalonia/Resources.Inputs.cache
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/obj/Debug/net9.0/Avalonia/resources
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/obj/Debug/net9.0/AvaloniaApp.GeneratedMSBuildEditorConfig.editorconfig
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/obj/Debug/net9.0/AvaloniaApp.AssemblyInfoInputs.cache
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/obj/Debug/net9.0/AvaloniaApp.AssemblyInfo.cs
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/obj/Debug/net9.0/AvaloniaApp.csproj.CoreCompileInputs.cache
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/obj/Debug/net9.0/Avalonia.466377FB.Up2Date
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/obj/Debug/net9.0/AvaloniaApp.dll
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/obj/Debug/net9.0/refint/AvaloniaApp.dll
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/obj/Debug/net9.0/AvaloniaApp.pdb
+/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/AvaloniaApp/obj/Debug/net9.0/ref/AvaloniaApp.dll

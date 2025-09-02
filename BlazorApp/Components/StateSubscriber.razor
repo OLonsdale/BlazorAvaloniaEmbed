@@ -1,0 +1,23 @@
+
+@typeparam T where T : System.ComponentModel.INotifyPropertyChanged
+@implements IDisposable
+
+@code {
+    [Parameter] public T? Source { get; set; }
+
+    protected override void OnParametersSet()
+    {
+        if (Source != null)
+        {
+            Source.PropertyChanged -= OnChanged;
+            Source.PropertyChanged += OnChanged;
+        }
+    }
+
+    void OnChanged(object? s, System.ComponentModel.PropertyChangedEventArgs e) => InvokeAsync(StateHasChanged);
+
+    public void Dispose()
+    {
+        if (Source != null) Source.PropertyChanged -= OnChanged;
+    }
+}

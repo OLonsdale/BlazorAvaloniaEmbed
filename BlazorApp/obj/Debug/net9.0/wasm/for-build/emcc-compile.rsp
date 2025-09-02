@@ -1,0 +1,14 @@
+-O0
+-s USE_WEBGL2=1 --js-library="/home/oliver/.distrobox/debian/.nuget/packages/avalonia.browser/11.0.13/buildTransitive//interop.js" -sERROR_ON_UNDEFINED_SYMBOLS=0
+-g
+-v
+-fwasm-exceptions
+-DDISABLE_PERFTRACING_LISTEN_PORTS=1
+-DINVARIANT_GLOBALIZATION=1
+-DLINK_ICALLS=1
+-DGEN_PINVOKE=1
+-emit-llvm
+"-I/var/home/oliver/Downloads/BlazorAva/BlazorAvaloniaBridge_RunReady/BlazorApp/obj/Debug/net9.0/wasm/for-build"
+"-I/usr/share/dotnet/packs/Microsoft.NETCore.App.Runtime.Mono.browser-wasm/9.0.8/runtimes/browser-wasm/native/include/mono-2.0"
+"-I/usr/share/dotnet/packs/Microsoft.NETCore.App.Runtime.Mono.browser-wasm/9.0.8/runtimes/browser-wasm/native/include/wasm"
+-g
